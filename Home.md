@@ -49,6 +49,22 @@ Play as one of the four SWAT team members in order to save humanity from destruc
 
 (ToBeDone)
 
+1. Base Game Analisis
+
+2. Game Design Document
+
+3. User Interface Document
+
+4. Audio Bible
+
+5. Art Bible
+
+6. Tech Design Document
+
+7. QA Plan
+
+8. Production Plan
+
 ## License
 
 ![Captura de pantalla (303)](https://user-images.githubusercontent.com/72123380/157974431-a9d08ea0-f502-40c2-a248-cc3f618f38fc.png)
