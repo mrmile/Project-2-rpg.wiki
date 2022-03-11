@@ -1,5 +1,5 @@
 
-## Capitolio Studios
+# Capitolio Studios
 (logo of the Group)
 
 ## Synopsis of the videogame
