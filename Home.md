@@ -1,4 +1,3 @@
-# Project-2-rpg wiki
 
 ## Capitolio Studios
 (logo of the Group)
