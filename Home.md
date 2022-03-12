@@ -1,6 +1,8 @@
 
 # Capitolio Studios
 (logo of the Group)
+![team_logo](https://user-images.githubusercontent.com/73582929/158032547-0d006367-98b4-4e28-8e21-d657fcc87d59.png)
+
 
 ## Synopsis of the videogame
 
