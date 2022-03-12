@@ -16,7 +16,7 @@ Play as one of the four SWAT team members in order to save humanity from destruc
 
 * Otto Tolo
 
-    - Lead
+    - Lead & Management
     - Github account: [ottotolo](https://github.com/ottotolo)
 
 * Alejandro Martin
