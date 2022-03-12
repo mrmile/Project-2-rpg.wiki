@@ -3,6 +3,8 @@
 
 ![team_logo](https://user-images.githubusercontent.com/73582929/158032547-0d006367-98b4-4e28-8e21-d657fcc87d59.png)
 
+![team_logo v3 h](https://user-images.githubusercontent.com/73582929/158032973-df42f5c6-7e8f-4865-a76a-5d175a42d5d5.png)
+
 
 ## Synopsis of the videogame
 
