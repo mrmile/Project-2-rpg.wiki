@@ -50,21 +50,21 @@ Play as one of the four SWAT team members in order to save humanity from destruc
 
 (ToBeDone)
 
-1. Base Game Analisis
+1. Base Game Analysis
 
-2. [Game Design Document](https://github.com/mrmile/Project-2-rpg/wiki/Game-Design-Document)
+2. Production Plan
 
-3. User Interface Document
+3. User Interface
 
 4. Audio Bible
 
 5. Art Bible
 
-6. Tech Design Document
+6. Tech Design
 
 7. QA Plan
 
-8. Production Plan
+8. [Game Design](https://github.com/mrmile/Project-2-rpg/wiki/Game-Design-Document)
 
 ## License
 
