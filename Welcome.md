@@ -48,7 +48,6 @@ Play as one of the four SWAT team members in order to save humanity from destruc
 
 ## Index
 
-(ToBeDone)
 
 1. Base Game Analysis
 
