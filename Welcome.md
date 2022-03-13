@@ -54,17 +54,17 @@ Play as one of the four SWAT team members in order to save humanity from destruc
 
 2. Production Plan
 
-3. User Interface
+3. [Game Design](https://github.com/mrmile/Project-2-rpg/wiki/Game-Design-Document)
 
-4. Audio Bible
+4. Tech Design
 
 5. Art Bible
 
-6. Tech Design
+6. Audio Bible
 
-7. QA Plan
+7. User Interface
 
-8. [Game Design](https://github.com/mrmile/Project-2-rpg/wiki/Game-Design-Document)
+8. QA Plan
 
 ## License
 
