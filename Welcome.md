@@ -14,7 +14,7 @@ They are in a important mission, find the doctor and stop the endemic virus that
 
 Play as one of the four SWAT team members in order to save humanity from destruction, finding a cure for the virus while you fight numerous groups of zombies 
 
-## Team Members
+## Developer Team
 
 * Otto Tolo
 
